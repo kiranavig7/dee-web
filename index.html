@@ -233,13 +233,13 @@ footer {
 <script>
 setInterval(() => {
   let bintang = document.createElement("div");
-  bintang.innerHTML = "🍭";
-  bintang.style.position = "fixed";
-  bintang.style.left = Math.random() * 100 + "vw";
-  bintang.style.top = "0";
-  bintang.style.pointerEvents = "none";
-  bintang.style.animation = "jatuh 3s linear";
-  document.body.appendChild(bintang);
+  star.innerHTML = "🍭";
+  star.style.position = "fixed";
+  star.style.left = Math.random() * 100 + "vw";
+  star.style.top = "0";
+  star.style.pointerEvents = "none";
+  star.style.animation = "fall 3s linear";
+  document.body.appendChild(star);
 
   setTimeout(() => bintang.remove(), 3000);
 }, 300);
@@ -247,4 +247,4 @@ setInterval(() => {
 
 </body>
 </html>
-
+/* made w edublock n text editor cb*/
